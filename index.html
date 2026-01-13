@@ -3,7 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jack Sawyer's Bookstore - Your destination for science fiction, cookbooks, and literary adventures. Shop bestsellers and discover new authors." />
+  <meta name="keywords" content="books, bookstore, science fiction, cookbooks, Jack Sawyer, bestsellers" />
+  <meta name="author" content="Jack Sawyer" />
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jack Sawyer's Bookstore" />
+  <meta property="og:description" content="Your Literary Adventure Starts Here" />
+  <meta property="og:image" content="https://placehold.co/1200x630/4A90E2/ffffff?text=Sawyer+Books" />
+  
   <title>Sawyer Books - Your Literary Adventure Starts Here</title>
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>" />
 </head>
 
 <body>
@@ -41,8 +52,8 @@
         </select>
 
         <label for="price-range">Max Price: $<output id="price-output">50</output></label>
-        <input type="range" id="price-range" min="0" max="100" value="50" 
-               oninput="document.getElementById('price-output').value = this.value" />
+        <input type="range" id="price-range" min="0" max="100" value="50"
+          oninput="document.getElementById('price-output').value = this.value" />
       </form>
     </section>
 
@@ -50,21 +61,65 @@
       <h2>Featured Books</h2>
       <p>Browse our collection of amazing books</p>
       
+      <h3>📊 Bestseller Rankings</h3>
+      <table border="1">
+        <caption>This Week's Top Books</caption>
+        <thead>
+          <tr>
+            <th scope="col">Rank</th>
+            <th scope="col">Title</th>
+            <th scope="col">Genre</th>
+            <th scope="col">Rating</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><cite>Jack's SciFi Adventure</cite></td>
+            <td>Science Fiction</td>
+            <td>⭐⭐⭐⭐⭐ (4.8/5)</td>
+            <td>$19.99</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><cite>Jack's Recipes</cite></td>
+            <td>Cooking</td>
+            <td>⭐⭐⭐⭐ (4.5/5)</td>
+            <td>$24.99</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><cite>Malcolm's Journey</cite></td>
+            <td>Adventure</td>
+            <td>⭐⭐⭐⭐⭐ (4.9/5)</td>
+            <td>$22.99</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5"><em>Updated weekly</em></td>
+          </tr>
+        </tfoot>
+      </table>
+      <br />
+
       <div class="card-container">
         <article class="card" id="sally-adventure-book">
           <figure>
-            <img src="https://via.placeholder.com/200x300/4A90E2/ffffff?text=SciFi+Adventure" 
-                 alt="Jack's SciFi Adventure Book Cover" width="200" height="300" />
+            <img src="https://placehold.co/200x300/4A90E2/ffffff?text=SciFi+Adventure"
+              alt="Jack's SciFi Adventure Book Cover" width="200" height="300" />
             <figcaption>Book Cover</figcaption>
           </figure>
-          
+
           <h3><cite>Jack's SciFi Adventure</cite></h3>
           <p><strong>Author:</strong> Jack Sawyer</p>
           <p>This is an epic story of Jack and his dog Malcolm as they navigate through other worlds.</p>
-          
+
           <details>
             <summary>Read More Details</summary>
-            <p><strong>Pages:</strong> 342 | <strong><abbr title="International Standard Book Number">ISBN</abbr>:</strong> 978-3-16-148410-0</p>
+            <p><strong>Pages:</strong> 342 | <strong><abbr
+                  title="International Standard Book Number">ISBN</abbr>:</strong> 978-3-16-148410-0</p>
             <p><strong>Published:</strong> <time datetime="2025-06-15">June 15, 2025</time></p>
             <blockquote>
               <p>"An absolutely thrilling adventure that kept me up all night!" - <cite>BookReview Magazine</cite></p>
@@ -72,28 +127,45 @@
           </details>
 
           <p><strong>Stock:</strong> <meter min="0" max="100" value="85" title="85 copies available">85%</meter></p>
-          
+
           <p class="price">
             <del>$29.99</del> <ins><mark>$19.99 - ON SALE!</mark></ins>
           </p>
+
+          <fieldset>
+            <legend>Purchase Options</legend>
+            <label>Quantity: <input type="number" min="1" max="10" value="1" style="width: 60px;" /></label>
+            <br /><br />
+            <label><input type="radio" name="format-scifi" value="hardcover" checked /> Hardcover</label>
+            <label><input type="radio" name="format-scifi" value="paperback" /> Paperback</label>
+            <label><input type="radio" name="format-scifi" value="ebook" /> E-book</label>
+          </fieldset>
+          <br />
+          
+          <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+            <p>🎧 Your browser doesn't support audio. <a href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">Download audiobook sample</a></p>
+          </audio>
+          <p><small>🎧 Listen to Chapter 1 preview</small></p>
           
           <button class="btn" onclick="document.getElementById('cart-modal').showModal()">Buy Now</button>
         </article>
 
         <article class="card" id="dave-cooking-book">
           <figure>
-            <img src="https://via.placeholder.com/200x300/E67E22/ffffff?text=Recipes" 
-                 alt="Jack's Recipes Book Cover" width="200" height="300" />
+            <img src="https://placehold.co/200x300/E67E22/ffffff?text=Recipes" alt="Jack's Recipes Book Cover"
+              width="200" height="300" />
             <figcaption>Book Cover</figcaption>
           </figure>
-          
+
           <h3><cite>Jack's Recipes</cite></h3>
           <p><strong>Author:</strong> Jack Sawyer</p>
           <p>A cookbook with recipes on how to eat like a HEALTHY man.</p>
-          
+
           <details>
             <summary>Read More Details</summary>
-            <p><strong>Pages:</strong> 256 | <strong><abbr title="International Standard Book Number">ISBN</abbr>:</strong> 978-1-23-456789-7</p>
+            <p><strong>Pages:</strong> 256 | <strong><abbr
+                  title="International Standard Book Number">ISBN</abbr>:</strong> 978-1-23-456789-7</p>
             <p><strong>Published:</strong> <time datetime="2025-09-20">September 20, 2025</time></p>
             <blockquote>
               <p>"Revolutionary approach to healthy eating!" - <cite>Culinary Times</cite></p>
@@ -101,14 +173,86 @@
           </details>
 
           <p><strong>Stock:</strong> <meter min="0" max="100" value="45" title="45 copies available">45%</meter></p>
-          
+
           <p class="price">$24.99</p>
+
+          <fieldset>
+            <legend>Purchase Options</legend>
+            <label>Quantity: <input type="number" min="1" max="10" value="1" style="width: 60px;" /></label>
+            <br /><br />
+            <label><input type="radio" name="format-recipes" value="hardcover" checked /> Hardcover</label>
+            <label><input type="radio" name="format-recipes" value="paperback" /> Paperback</label>
+          </fieldset>
+          <br />
+          
+          <video width="320" height="180" controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+            <p>🎬 Your browser doesn't support video. <a href="https://www.w3schools.com/html/mov_bbb.mp4">Download book trailer</a></p>
+          </video>
+          <p><small>🎬 Watch the author's cooking demonstration</small></p>
           
           <button class="btn" onclick="document.getElementById('cart-modal').showModal()">Buy Now</button>
         </article>
       </div>
     </section>
 
+    <section id="newsletter">
+      <h2>📧 Join Our Book Club Newsletter</h2>
+      <form action="/subscribe" method="post">
+        <fieldset>
+          <legend>Subscribe for exclusive deals and new releases</legend>
+          
+          <label for="subscriber-name">Full Name:</label>
+          <input type="text" id="subscriber-name" name="name" required minlength="2" placeholder="John Doe" />
+          <br /><br />
+          
+          <label for="subscriber-email">Email:</label>
+          <input type="email" id="subscriber-email" name="email" required placeholder="john@example.com" />
+          <br /><br />
+          
+          <label for="subscriber-phone">Phone (optional):</label>
+          <input type="tel" id="subscriber-phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" />
+          <br /><br />
+          
+          <label for="favorite-genre">Favorite Genres:</label><br />
+          <select id="favorite-genre" name="genres" multiple size="4">
+            <optgroup label="Fiction">
+              <option value="scifi">Science Fiction</option>
+              <option value="fantasy">Fantasy</option>
+              <option value="mystery">Mystery</option>
+              <option value="thriller">Thriller</option>
+            </optgroup>
+            <optgroup label="Non-Fiction">
+              <option value="cooking">Cooking</option>
+              <option value="biography">Biography</option>
+              <option value="history">History</option>
+              <option value="science">Science</option>
+            </optgroup>
+          </select>
+          <br /><br />
+          
+          <label for="reading-frequency">How often do you read?</label>
+          <input type="range" id="reading-frequency" name="frequency" min="1" max="5" value="3" list="frequency-markers" />
+          <datalist id="frequency-markers">
+            <option value="1" label="Rarely"></option>
+            <option value="2"></option>
+            <option value="3" label="Weekly"></option>
+            <option value="4"></option>
+            <option value="5" label="Daily"></option>
+          </datalist>
+          <br /><br />
+          
+          <label><input type="checkbox" name="terms" required /> I agree to receive email updates</label>
+          <br /><br />
+          
+          <label for="comments">Comments or book requests:</label><br />
+          <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Tell us what you'd like to see in our store..."></textarea>
+          <br /><br />
+          
+          <button type="submit" class="btn">Subscribe Now</button>
+          <button type="reset">Clear Form</button>
+        </fieldset>
+      </form>
     <aside id="featured-offer">
       <h3>🎉 Special Offer!</h3>
       <p>Buy 2 books and get <mark>25% off</mark> your order!</p>
@@ -133,8 +277,40 @@
   </dialog>
 
   <footer>
+    <section id="store-location">
+      <h3>📍 Visit Our Physical Store</h3>
+      <address>
+        <strong>Jack Sawyer's Bookstore</strong><br />
+        456 Queen Anne Avenue North<br />
+        Seattle, WA 98109<br />
+        Phone: <a href="tel:+12065551234">(206) 555-1234</a><br />
+        Email: <a href="mailto:info@sawyerbooks.com">info@sawyerbooks.com</a>
+      </address>
+      
+      <h4>Store Hours:</h4>
+      <dl>
+        <dt>Monday - Friday:</dt>
+        <dd>9:00 AM - 8:00 PM</dd>
+        <dt>Saturday:</dt>
+        <dd>10:00 AM - 6:00 PM</dd>
+        <dt>Sunday:</dt>
+        <dd>12:00 PM - 5:00 PM</dd>
+      </dl>
+      
+      <iframe 
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-122.3600%2C47.6320%2C-122.3500%2C47.6420&layer=mapnik&marker=47.6370,-122.3550" 
+        width="400" 
+        height="300" 
+        style="border:1px solid black">
+      </iframe>
+      <p><small>📍 <a href="https://www.openstreetmap.org/?mlat=47.6370&mlon=-122.3550#map=16/47.6370/-122.3550" target="_blank">View larger map</a></small></p>
+    </section>
+    
+    <hr />
+    
     <p>&copy; <time datetime="2026">2026</time> Jack Sawyer's Bookstore. All rights reserved.</p>
     <p>Contact us: <a href="mailto:info@sawyerbooks.com">info@sawyerbooks.com</a></p>
+    <p><small>Built with ❤️ for book lovers everywhere</small></p>
   </footer>
 </body>
 
