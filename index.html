@@ -1,0 +1,141 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sawyer Books - Your Literary Adventure Starts Here</title>
+</head>
+
+<body>
+  <header>
+    <h1>📚 Jack Sawyer's Bookstore</h1>
+    <nav>
+      <ul>
+        <li><a href="#bestsellers">Bestsellers</a></li>
+        <li><a href="#genres">Genres</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="search-section">
+      <h2>Find Your Next Read</h2>
+      <form>
+        <label for="book-search">Search Books:</label>
+        <input type="search" id="book-search" list="book-suggestions" placeholder="Search by title or author..." />
+        <datalist id="book-suggestions">
+          <option value="Jack's SciFi Adventure">
+          <option value="Jack's Recipies">
+          <option value="Malcolm's Journey">
+        </datalist>
+
+        <label for="genre-filter">Genre:</label>
+        <select id="genre-filter">
+          <option value="all">All Genres</option>
+          <option value="scifi">Science Fiction</option>
+          <option value="cooking">Cooking</option>
+          <option value="mystery">Mystery</option>
+          <option value="fantasy">Fantasy</option>
+        </select>
+
+        <label for="price-range">Max Price: $<output id="price-output">50</output></label>
+        <input type="range" id="price-range" min="0" max="100" value="50" 
+               oninput="document.getElementById('price-output').value = this.value" />
+      </form>
+    </section>
+
+    <section id="bestsellers">
+      <h2>Featured Books</h2>
+      <p>Browse our collection of amazing books</p>
+      
+      <div class="card-container">
+        <article class="card" id="sally-adventure-book">
+          <figure>
+            <img src="https://via.placeholder.com/200x300/4A90E2/ffffff?text=SciFi+Adventure" 
+                 alt="Jack's SciFi Adventure Book Cover" width="200" height="300" />
+            <figcaption>Book Cover</figcaption>
+          </figure>
+          
+          <h3><cite>Jack's SciFi Adventure</cite></h3>
+          <p><strong>Author:</strong> Jack Sawyer</p>
+          <p>This is an epic story of Jack and his dog Malcolm as they navigate through other worlds.</p>
+          
+          <details>
+            <summary>Read More Details</summary>
+            <p><strong>Pages:</strong> 342 | <strong><abbr title="International Standard Book Number">ISBN</abbr>:</strong> 978-3-16-148410-0</p>
+            <p><strong>Published:</strong> <time datetime="2025-06-15">June 15, 2025</time></p>
+            <blockquote>
+              <p>"An absolutely thrilling adventure that kept me up all night!" - <cite>BookReview Magazine</cite></p>
+            </blockquote>
+          </details>
+
+          <p><strong>Stock:</strong> <meter min="0" max="100" value="85" title="85 copies available">85%</meter></p>
+          
+          <p class="price">
+            <del>$29.99</del> <ins><mark>$19.99 - ON SALE!</mark></ins>
+          </p>
+          
+          <button class="btn" onclick="document.getElementById('cart-modal').showModal()">Buy Now</button>
+        </article>
+
+        <article class="card" id="dave-cooking-book">
+          <figure>
+            <img src="https://via.placeholder.com/200x300/E67E22/ffffff?text=Recipes" 
+                 alt="Jack's Recipes Book Cover" width="200" height="300" />
+            <figcaption>Book Cover</figcaption>
+          </figure>
+          
+          <h3><cite>Jack's Recipes</cite></h3>
+          <p><strong>Author:</strong> Jack Sawyer</p>
+          <p>A cookbook with recipes on how to eat like a HEALTHY man.</p>
+          
+          <details>
+            <summary>Read More Details</summary>
+            <p><strong>Pages:</strong> 256 | <strong><abbr title="International Standard Book Number">ISBN</abbr>:</strong> 978-1-23-456789-7</p>
+            <p><strong>Published:</strong> <time datetime="2025-09-20">September 20, 2025</time></p>
+            <blockquote>
+              <p>"Revolutionary approach to healthy eating!" - <cite>Culinary Times</cite></p>
+            </blockquote>
+          </details>
+
+          <p><strong>Stock:</strong> <meter min="0" max="100" value="45" title="45 copies available">45%</meter></p>
+          
+          <p class="price">$24.99</p>
+          
+          <button class="btn" onclick="document.getElementById('cart-modal').showModal()">Buy Now</button>
+        </article>
+      </div>
+    </section>
+
+    <aside id="featured-offer">
+      <h3>🎉 Special Offer!</h3>
+      <p>Buy 2 books and get <mark>25% off</mark> your order!</p>
+      <p>Offer ends: <time datetime="2026-01-31">January 31, 2026</time></p>
+      <progress value="15" max="31">Day 15 of 31</progress>
+    </aside>
+
+    <section id="checkout-section">
+      <p>Review your selections and continue to checkout.</p>
+      <div class="btn-container">
+        <button class="btn" onclick="document.getElementById('cart-modal').showModal()">View Cart 🛒</button>
+        <button class="btn">Checkout</button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="cart-modal">
+    <h3>Your Shopping Cart</h3>
+    <p>Your cart is currently empty.</p>
+    <p><strong>Tip:</strong> Press <kbd>Esc</kbd> to close this dialog</p>
+    <button onclick="this.closest('dialog').close()">Close</button>
+  </dialog>
+
+  <footer>
+    <p>&copy; <time datetime="2026">2026</time> Jack Sawyer's Bookstore. All rights reserved.</p>
+    <p>Contact us: <a href="mailto:info@sawyerbooks.com">info@sawyerbooks.com</a></p>
+  </footer>
+</body>
+
+</html>
